@@ -1,1 +1,3 @@
 # Municipal Planning Services
+
+A Clarity smart contract for urban development management. The system coordinates zoning analysis where applicants submit rezoning requests tracked through approval workflows, comprehensive planning with draft-to-adoption lifecycle management, public hearing scheduling tied to specific applications, and implementation task assignment with priority levels and deadlines. Each component maintains its own data map with role-based permissions allowing planners to update zoning statuses, coordinators to manage plan revisions, and administrators to schedule hearings and create tasks. Designed for municipal planning consultants who need structured workflows and transparent decision tracking across multiple concurrent projects.
